@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="FireAlaramServer/FireAlaramServer.vcxproj" Id="d6273ce5-d36f-48d1-9162-8cb34ddeaef1" />
+  <Project Path="FireAlarmNetwork/FireAlarmNetwork.vcxproj" Id="785ad168-cd41-472b-98e6-180bb7ff7a7f" />
+</Solution>
