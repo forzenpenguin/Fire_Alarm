@@ -89,9 +89,9 @@ private:
             int smoke_value = std::stoi(line);
             std::cout << "Smoke value: " << smoke_value << std::endl;
 
-            if (smoke_value > 100) {
+            //if (smoke_value > 100) {
                 send_message("Smoke: " + std::to_string(smoke_value));
-            }
+            //}
         }
         catch (const std::exception& e) {
             std::cerr << "ParseError: could not parse '" << line << "' (" << e.what() << ")" << std::endl;
@@ -151,7 +151,7 @@ private:
 };
 
 int main() {
-    const std::string host = "10.43.243.139";
+    const std::string host = "172.16.187.200";
     const unsigned short port = 1234;
     const std::string serial_port_name = "COM4";
     const std::string location = "Gollis University, Idaacada, 26 June, Hargeisa"; // <-- set this to wherever this setup is deployed

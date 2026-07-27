@@ -95,7 +95,7 @@ int main() {
     cout << "UDP server" << endl;
     try {
         boost::asio::io_context io_context;
-        udp_server server(io_context, "10.43.243.139", 1234);
+        udp_server server(io_context, "172.16.187.200", 1234);
         io_context.run();
     }
     catch (exception& e) {
